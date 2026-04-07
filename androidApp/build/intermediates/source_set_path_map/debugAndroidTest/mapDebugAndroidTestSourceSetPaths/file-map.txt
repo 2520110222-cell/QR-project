@@ -1,0 +1,4 @@
+com.qrsafescan.android.test.androidApp-androidTest-0 D:\QRproject-main\QRproject-main\kmp_qr_safe_scan\androidApp\build\generated\res\resValues\androidTest\debug
+com.qrsafescan.android.test.androidApp-mergeDebugAndroidTestResources-1 D:\QRproject-main\QRproject-main\kmp_qr_safe_scan\androidApp\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.qrsafescan.android.test.androidApp-mergeDebugAndroidTestResources-2 D:\QRproject-main\QRproject-main\kmp_qr_safe_scan\androidApp\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.qrsafescan.android.test.androidApp-debugAndroidTest-3 D:\QRproject-main\QRproject-main\kmp_qr_safe_scan\androidApp\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.qrsafescan.android.androidApp-debug-73:/xml_network_security_config.xml.flat",
+        "source": "com.qrsafescan.android.androidApp-main-75:/xml/network_security_config.xml"
+    }
+]
